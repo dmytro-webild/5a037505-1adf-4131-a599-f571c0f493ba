@@ -55,27 +55,27 @@ export default function LandingPage() {
       description="Experience global luxury with real-time availability and premium booking services."
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/ultra-luxury-high-end-modern-villa-with--1774685715344-f544ae01.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/ultra-luxury-high-end-modern-villa-with--1774685715344-f544ae01.png?_wi=1",
           imageAlt: "Luxury Villa Pool",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png?_wi=1",
           imageAlt: "Hotel Suite",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/stunning-private-villa-on-a-tropical-bea-1774685715566-546d8501.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/stunning-private-villa-on-a-tropical-bea-1774685715566-546d8501.png?_wi=1",
           imageAlt: "Beach Resort",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/cozy-mountain-lodge-interior-with-firepl-1774685714413-95b9f1f2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/cozy-mountain-lodge-interior-with-firepl-1774685714413-95b9f1f2.png?_wi=1",
           imageAlt: "Mountain Lodge",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/ultra-luxury-high-end-modern-villa-with--1774685715344-f544ae01.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/ultra-luxury-high-end-modern-villa-with--1774685715344-f544ae01.png?_wi=2",
           imageAlt: "Villa 2",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png?_wi=2",
           imageAlt: "Suite 2",
         },
       ]}
@@ -131,19 +131,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Azure Villa, Bali",
           price: "$850/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/stunning-private-villa-on-a-tropical-bea-1774685715566-546d8501.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/stunning-private-villa-on-a-tropical-bea-1774685715566-546d8501.png?_wi=2",
         },
         {
           id: "p2",
           name: "Grand Skyline Suite, Dubai",
           price: "$1200/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/interior-of-a-luxury-hotel-suite-with-fl-1774685714526-cf1562f8.png?_wi=3",
         },
         {
           id: "p3",
           name: "Peak Cabin, Aspen",
           price: "$950/night",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/cozy-mountain-lodge-interior-with-firepl-1774685714413-95b9f1f2.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BZ9MGmxeX2G24feu1sXwZeei0Z/cozy-mountain-lodge-interior-with-firepl-1774685714413-95b9f1f2.png?_wi=2",
         },
       ]}
       title="Featured Luxury Stays"
